@@ -17,27 +17,6 @@
 </p>
 
 ---
-
-## About me
-
-- 🎓 Graduated in 2026 from **Software Engineering Technology** at Centennial College, with a 4-year Computer Science background from Uninove.
-- 💼 Looking for my first **developer role**, open to full-time positions in the Ottawa area.
-- 🛠️ I build full-stack applications with authentication, REST APIs, databases and cloud deployment.
-- 🌱 Currently improving my testing and CI/CD skills, and learning French.
-- 🌎 Brazilian, fluent in English and Portuguese.
-
-## Featured project
-
-### 🧬 [BioTrace](https://github.com/KevinRodrigues214/biotrace)
-
-Fitness and wellness web app that combines workout logging, nutrition tracking, user profiles and an interactive 3D body dashboard.
-
-- **Stack:** JavaScript, Node.js, Express, MongoDB
-- **Highlights:** JWT authentication with bcrypt, token revocation on logout, REST API, deployed on Cloudflare Pages, Vercel and MongoDB Atlas
-- 🔗 [Live demo](https://biotrace.pages.dev) · [Source code](https://github.com/KevinRodrigues214/biotrace)
-
-More work is available in my pinned repositories.
-
 ## Activity
 
 <p align="center">
