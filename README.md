@@ -44,11 +44,6 @@ More work is available in my pinned repositories.
 
 ## Activity
 
-<div data-importer="activity" align="center">
-  <img src="https://streak-stats.demolab.com?user=KevinRodrigues214&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph" /> <br>
-  <img src="https://raw.githubusercontent.com/KevinRodrigues214/KevinRodrigues214/activity-graph-output/activity-graph.svg?radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph graph" />
-</div>
-
 <p align="center">
 <picture data-importer="pacman">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KevinRodrigues214/KevinRodrigues214/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
