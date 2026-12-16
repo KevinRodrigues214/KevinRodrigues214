@@ -1,9 +1,5 @@
 <h1 align="center">Hi! I'm Kevin Rodrigues 👋</h1>
 
-<p align="center">
-  Junior full-stack developer based in <b>Ottawa, ON</b> 🇨🇦<br>
-  Software Engineering Technology graduate (Centennial College) · Computer Science background (Uninove)
-</p>
 
 <div data-importer="stats" align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=KevinRodrigues214&show_icons=true&theme=dracula&hide_border=false&count_private=true" height="150" alt="GitHub stats" />
